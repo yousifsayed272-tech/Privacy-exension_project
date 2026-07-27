@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Privacy Manager</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      width: 340px;
+      padding: 10px;
+    }
+
+    button {
+      margin-top: 5px;
+      cursor: pointer;
+      width: 100%;
+      padding: 6px;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin-top: 5px;
+      padding: 5px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      height: 140px;
+      resize: none;
+    }
+
+    li {
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .stats {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    h3 {
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Privacy Manager</h2>
+
+  <!-- Cookies -->
+  <button id="getCookies">Show Cookies</button>
+  <ul id="cookieList"></ul>
+
+  <hr>
+
+  <!-- Trackers -->
+  <button id="getTrackers">Show Detected</button>
+  <button id="getBlocked">Show Blocked</button>
+  <button id="clearTrackers">Clear</button>
+
+  <div class="stats">
+    Detected: <span id="detectedCount">0</span><br>
+    Blocked: <span id="blockedCount">0</span>
+  </div>
+
+  <ul id="trackerList"></ul>
+
+  <hr>
+
+  <!-- Blocking -->
+  <button id="toggleBlocking">Enable Blocking</button>
+
+  <hr>
+
+  <!-- NLP -->
+  <button id="analyzePolicy">Analyze Privacy</button>
+
+  <div id="analysisResult" style="margin-top:10px;"></div>
+
+  <hr>
+
+  <!-- GDPR -->
+  <h3>GDPR Requests</h3>
+
+  <input
+    id="userName"
+    placeholder="Your Name"
+  >
+
+  <input
+    id="userEmail"
+    placeholder="Your Email"
+  >
+
+  <button id="generateAccess">
+    Generate Access Request
+  </button>
+
+  <button id="generateDelete">
+    Generate Delete Request
+  </button>
+
+  <textarea id="gdprOutput"></textarea>
+
+  <button id="copyGDPR">
+    Copy
+  </button>
+
+  <button id="sendGDPR">
+    Send via Email
+  </button>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>
